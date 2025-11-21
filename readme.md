@@ -1,0 +1,1 @@
+repository to collect notes and code examples from Powerful Python
